@@ -1,5 +1,7 @@
 # github-skill-publisher
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Tool for packaging and publishing OpenClaw skills to GitHub repositories.
 
 ## What It Does
